@@ -35,4 +35,4 @@ node build.mjs
 
 ## License
 
-[MIT](./LICENSE)
+[MIT + NO CLAUDE License (MITNC-1.0)](./LICENSE)
